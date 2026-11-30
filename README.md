@@ -1,4 +1,4 @@
-# TP RAG agentique
+# TP RAG agentique 
 
 Dans ce TP, vous allez construire un agent qui explore un corpus d'articles scientifiques pour répondre à des questions, et mesurer ce qu'il apporte par rapport à un RAG classique. Tout s'exécute sur le GPU gratuit de Google Colab.
 
